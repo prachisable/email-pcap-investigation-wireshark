@@ -1,0 +1,9 @@
+*.pcap
+*.pcapng
+*.cap
+*.gz
+*.key
+*.pem
+*.p12
+*.pfx
+.env
